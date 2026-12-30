@@ -319,8 +319,41 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 0;border
     </div>
   </div>
 
+  <!-- NORTHSTAR -->
+  <div class="proj rv" id="ns">
+    <div class="fig">
+      <div class="shot tilt">
+        <div class="win"><i></i><i></i><i></i><em>northstar-agent · one customer chat</em></div>
+        <div class="trace">
+          <h4>How a chat is handled <small>EN / FR</small></h4>
+          <div class="tl"><span class="n">1</span><div><code>input check</code><span class="v">looks for attacks and unsafe requests</span></div><span class="ok">CHECKED</span></div>
+          <div class="tl"><span class="n">2</span><div><code>router</code><span class="v">sends the chat to the right desk</span></div><span class="ok">ROUTED</span></div>
+          <div class="tl"><span class="n">3</span><div><code>specialist desk</code><span class="v">booking, warranty and recalls, or billing and lease</span></div><span class="ok">ANSWERS</span></div>
+          <div class="tl"><span class="n">4</span><div><code>dealer system</code><span class="v">identity check enforced in code</span></div><span class="ok">VERIFIED</span></div>
+          <div class="tl critic"><span class="n">✓</span><div><code>handoff</code><span class="v">a person takes over when the agent should not decide</span></div><span class="soon">TO A PERSON</span></div>
+          <div class="chk"><span>All data is synthetic</span><span>Each desk has only its own tools</span></div>
+        </div>
+      </div>
+      <div class="cap">Agent flow illustration</div>
+    </div>
+    <div class="pt">
+      <div class="tags"><span class="tag">MMAI 894 · Team project</span><span class="tag">AI agents</span><span class="tag o">Python</span><span class="tag o">Guardrails</span></div>
+      <h3>Northstar Motors Agent</h3>
+      <p>A bilingual customer-support agent for a fictional Ontario car dealership, built by a team of six. It answers service questions, stays within its limits, and passes the chat to a person when it should.</p>
+      <div class="how">How it works</div>
+      <ul class="steps">
+        <li><span class="ic">1</span><div><b>Several specialists:</b> <span>a router and three desks.</span></div></li>
+        <li><span class="ic">2</span><div><b>Guardrails:</b> <span>resisted 75 of 75 test attacks.</span></div></li>
+        <li><span class="ic">3</span><div><b>Measured twice:</b> <span>70% task success by the AI grader, 62.5% by human reviewers.</span></div></li>
+        <li><span class="ic">4</span><div><b>Real costs:</b> <span>the team recommended a controlled pilot, not a full launch.</span></div></li>
+      </ul>
+      <p class="role"><b>My role:</b> agent design, prompts and the mock dealer system. Teammates led the data, guardrails, fine-tuning, evaluation and cost model.</p>
+      <a href="https://github.com/Salikawtar/northstar-agent" target="_blank" rel="noopener" style="font-weight:600">View code on GitHub →</a>
+    </div>
+  </div>
+
   <!-- E2 -->
-  <div class="proj rv" id="e2">
+  <div class="proj flip rv" id="e2">
     <div class="fig">
       <div class="shot tilt">
         <div class="win"><i></i><i></i><i></i><em>E2 Assistant · Streamlit app</em></div>
@@ -368,7 +401,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 0;border
 
 
   <!-- RISK AGENT -->
-  <div class="proj flip rv" id="ra">
+  <div class="proj rv" id="ra">
     <div class="fig">
       <div class="shot tilt">
         <div class="win"><i></i><i></i><i></i><em>risk-agent · audit_log.jsonl</em></div>
@@ -404,7 +437,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 0;border
   </div>
 
   <!-- EBA -->
-  <div class="proj rv" id="eba">
+  <div class="proj flip rv" id="eba">
     <div class="fig">
       <div class="shot tilt">
         <div class="win"><i></i><i></i><i></i><em>Environmental Burden Assessment · Power BI</em></div>
@@ -535,7 +568,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 0;border
   function trace(id){var ls=document.querySelectorAll('#'+id+' .tl');ls.forEach(function(l,j){setTimeout(function(){l.classList.add('show')},150+j*450)});
     setTimeout(function(){var r=document.querySelector('#'+id+' .review');if(r)r.classList.add('show')},150+ls.length*450+200);}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;
-    e.target.classList.add('in');if(e.target.id==='e2')type();if(['rc','sd','ra'].indexOf(e.target.id)>-1)trace(e.target.id);io.unobserve(e.target);})},{threshold:.2});
+    e.target.classList.add('in');if(e.target.id==='e2')type();if(['rc','sd','ns','ra'].indexOf(e.target.id)>-1)trace(e.target.id);io.unobserve(e.target);})},{threshold:.2});
   document.querySelectorAll('.rv').forEach(function(r){io.observe(r)});
   document.querySelectorAll('.tilt').forEach(function(s){
     s.addEventListener('mousemove',function(ev){var b=s.getBoundingClientRect(),x=(ev.clientX-b.left)/b.width-.5,y=(ev.clientY-b.top)/b.height-.5;

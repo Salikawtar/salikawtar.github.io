@@ -199,6 +199,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 0;border
 .ok,.bad{font:700 10.5px JetBrains Mono,monospace;border-radius:5px;padding:2px 7px;white-space:nowrap}
 .ok{background:color-mix(in srgb,var(--green) 18%,transparent);color:var(--green)}
 .bad{background:color-mix(in srgb,var(--red) 18%,transparent);color:var(--red)}
+.soon{font:700 10.5px JetBrains Mono,monospace;border-radius:5px;padding:2px 7px;white-space:nowrap;background:color-mix(in srgb,var(--gold) 20%,transparent);color:var(--gold)}
 .tl.critic{border-style:dashed}
 .tl.critic code{color:var(--gold)}
 .review{justify-self:start;margin-top:4px;font:700 11px JetBrains Mono,monospace;letter-spacing:.04em;color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:4px 12px;opacity:0;transition:opacity .5s}
@@ -247,6 +248,77 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 0;border
 <section id="work"><div class="wrap">
   <div class="rv"><div class="kick">Projects</div><h2 class="sh">Governance, put into practice</h2><p class="sub">Working tools that test governance ideas in real conditions: citations, clear limits, measured errors and honest reporting.</p></div>
 
+  <!-- RESPONSIBLE AI CHECK-UP -->
+  <div class="proj rv" id="rc">
+    <div class="fig">
+      <div class="shot tilt">
+        <div class="win"><i></i><i></i><i></i><em>Responsible AI Check-up · Streamlit app</em></div>
+        <div class="trace">
+          <h4>Report card <small>demo examples</small></h4>
+          <div class="tl"><span class="n">1</span><div><code>HireFast</code><span class="v">Ontario rule: say in job postings that AI is used</span></div><span class="bad">NOT MET</span></div>
+          <div class="tl"><span class="n">2</span><div><code>HireFast</code><span class="v">PIPEDA: does not cover these job applicants</span></div><span class="ok">NOT COVERED</span></div>
+          <div class="tl"><span class="n">3</span><div><code>LoanQuick</code><span class="v">Quebec law on automated decisions</span></div><span class="bad">NOT MET</span></div>
+          <div class="tl"><span class="n">4</span><div><code>LoanQuick</code><span class="v">Bill C-36: proposed, not law yet</span></div><span class="soon">COMING</span></div>
+          <div class="tl critic"><span class="n">✓</span><div><code>human review</code><span class="v">a person accepts, changes or sets aside each finding</span></div><span class="ok">PERSON SIGNS</span></div>
+          <div class="chk"><span>Rules decide, not the AI</span><span>Official sources linked</span><span>English and French</span></div>
+        </div>
+      </div>
+      <div class="cap">Report card illustration</div>
+    </div>
+    <div class="pt">
+      <div class="tags"><span class="tag">🥈 2nd place, AI Ladies Lounge Build Lab 2026</span><span class="tag">AI governance</span><span class="tag o">Python</span><span class="tag o">Streamlit</span></div>
+      <h3>Responsible AI Check-up</h3>
+      <p>Canada has no single AI law, so teams often do not know which rules apply to them. Describe your AI tool in plain words and get a report card: which Canadian rules apply, whether you meet them, and what to fix.</p>
+      <div class="how">How it works</div>
+      <ul class="steps">
+        <li><span class="ic">1</span><div><b>AI only reads:</b> <span>it turns your description into facts.</span></div></li>
+        <li><span class="ic">2</span><div><b>Rules decide:</b> <span>17 rules from privacy, Ontario hiring and federal policy.</span></div></li>
+        <li><span class="ic">3</span><div><b>A person signs:</b> <span>every finding can be reviewed and changed.</span></div></li>
+        <li><span class="ic">4</span><div><b>Clear limits:</b> <span>each report says what it does not check.</span></div></li>
+      </ul>
+      <p class="role"><b>Try it:</b> the four examples work right away. If the app is asleep, it takes about a minute to wake up. Not legal advice.</p>
+      <a href="https://responsible-ai-checkup.streamlit.app/" target="_blank" rel="noopener" style="font-weight:600">Try the live app →</a>
+      &nbsp;·&nbsp;
+      <a href="https://youtu.be/ToTZ5nrjHa8" target="_blank" rel="noopener" style="font-weight:600">Watch the demo →</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/Salikawtar/responsible-ai-checkup" target="_blank" rel="noopener" style="font-weight:600">View code on GitHub →</a>
+    </div>
+  </div>
+
+  <!-- SAYDO -->
+  <div class="proj flip rv" id="sd">
+    <div class="fig">
+      <div class="shot tilt">
+        <div class="win"><i></i><i></i><i></i><em>SayDo · Say vs Do gaps</em></div>
+        <div class="trace">
+          <h4>Food bank chatbot <small>demo project</small></h4>
+          <div class="tl"><span class="n">1</span><div><code>"No personal data is logged"</code><span class="v">code prints name, email and income</span></div><span class="bad">GAP</span></div>
+          <div class="tl"><span class="n">2</span><div><code>"A human signs off"</code><span class="v">code rejects on income alone, no review</span></div><span class="bad">GAP</span></div>
+          <div class="tl"><span class="n">3</span><div><code>"Data is deleted after 90 days"</code><span class="v">code saves to a file and never deletes</span></div><span class="bad">GAP</span></div>
+          <div class="tl"><span class="n">4</span><div><code>"We do not share student data"</code><span class="v">code sends it to an outside AI service</span></div><span class="bad">GAP</span></div>
+          <div class="chk"><span>Reads the words and the code</span><span>Suggests a fix for each gap</span></div>
+        </div>
+      </div>
+      <div class="cap">Say vs Do illustration</div>
+    </div>
+    <div class="pt">
+      <div class="tags"><span class="tag">New</span><span class="tag">Built with IBM Bob</span><span class="tag o">Python</span><span class="tag o">Streamlit</span></div>
+      <h3>SayDo</h3>
+      <p>Does your AI tool do what you say it does? SayDo helps student and volunteer teams compare their project description with their actual code, and shows every place where the two do not match.</p>
+      <div class="how">How it works</div>
+      <ul class="steps">
+        <li><span class="ic">1</span><div><b>Code check:</b> <span>six rules scan the Python files.</span></div></li>
+        <li><span class="ic">2</span><div><b>Policy check:</b> <span>AI rates five areas green, amber or red.</span></div></li>
+        <li><span class="ic">3</span><div><b>Gap check:</b> <span>compares what is said with what is done.</span></div></li>
+        <li><span class="ic">4</span><div><b>Report:</b> <span>plain-language findings to download.</span></div></li>
+      </ul>
+      <p class="role"><b>Context:</b> solo entry in the IBM AI Builders Challenge 2026, AI for Good category.</p>
+      <a href="https://youtu.be/IjC8K_tSh4c" target="_blank" rel="noopener" style="font-weight:600">Watch the demo →</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/Salikawtar/saydo" target="_blank" rel="noopener" style="font-weight:600">View code on GitHub →</a>
+    </div>
+  </div>
+
   <!-- E2 -->
   <div class="proj rv" id="e2">
     <div class="fig">
@@ -280,7 +352,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 0;border
       <div class="cap">Interface illustration</div>
     </div>
     <div class="pt">
-      <div class="tags"><span class="tag">⭐ Flagship</span><span class="tag">Responsible AI</span><span class="tag o">Python</span><span class="tag o">RAG</span></div>
+      <div class="tags"><span class="tag">Responsible AI</span><span class="tag o">Python</span><span class="tag o">RAG</span></div>
       <h3>E2 Assistant</h3>
       <p>An AI assistant that answers questions from public environmental documents. It was designed as a test of what makes an AI tool trustworthy: it quotes its sources, cites every claim, and refuses when it cannot answer.</p>
       <div class="how">How it works</div>
@@ -314,7 +386,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 0;border
       <div class="cap">Audit log illustration</div>
     </div>
     <div class="pt">
-      <div class="tags"><span class="tag">New</span><span class="tag">AI agents</span><span class="tag o">Python</span><span class="tag o">Gemini API</span></div>
+      <div class="tags"><span class="tag">AI agents</span><span class="tag o">Python</span><span class="tag o">Gemini API</span></div>
       <h3>Mini Portfolio Risk Investigator</h3>
       <p>An AI agent that investigates made-up client portfolios for three risks: one stock too large, not enough cash for withdrawals, and drift from the target mix. Built to test what it takes to keep an agent under control.</p>
       <div class="how">How it works</div>
@@ -460,10 +532,10 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 0;border
   function type(){if(typed)return;typed=true;var t=document.getElementById('typeE2'),k=0;
     (function go(){t.textContent=msg.slice(0,k++);if(k<=msg.length)setTimeout(go,20);else{t.classList.remove('typing');
       document.querySelectorAll('.evc').forEach(function(c,j){setTimeout(function(){c.classList.add('show')},200+j*300)})}})();}
-  function trace(){var ls=document.querySelectorAll('#ra .tl');ls.forEach(function(l,j){setTimeout(function(){l.classList.add('show')},150+j*450)});
-    setTimeout(function(){var r=document.querySelector('#ra .review');if(r)r.classList.add('show')},150+ls.length*450+200);}
+  function trace(id){var ls=document.querySelectorAll('#'+id+' .tl');ls.forEach(function(l,j){setTimeout(function(){l.classList.add('show')},150+j*450)});
+    setTimeout(function(){var r=document.querySelector('#'+id+' .review');if(r)r.classList.add('show')},150+ls.length*450+200);}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;
-    e.target.classList.add('in');if(e.target.id==='e2')type();if(e.target.id==='ra')trace();io.unobserve(e.target);})},{threshold:.2});
+    e.target.classList.add('in');if(e.target.id==='e2')type();if(['rc','sd','ra'].indexOf(e.target.id)>-1)trace(e.target.id);io.unobserve(e.target);})},{threshold:.2});
   document.querySelectorAll('.rv').forEach(function(r){io.observe(r)});
   document.querySelectorAll('.tilt').forEach(function(s){
     s.addEventListener('mousemove',function(ev){var b=s.getBoundingClientRect(),x=(ev.clientX-b.left)/b.width-.5,y=(ev.clientY-b.top)/b.height-.5;
